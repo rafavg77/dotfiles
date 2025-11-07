@@ -1,0 +1,35 @@
+# ─────────────────────────────
+# Monitors (Rafa / Adaptado de John-Ling)
+# ─────────────────────────────
+
+$monitorA = DP-1      # Izquierdo vertical (HP 24fw)
+$monitorB = DP-3      # Central (Acer VG270)
+$monitorC = eDP-1     # Derecho (Laptop - Chimei Innolux)
+
+# Monitores configurados
+# Formato: monitor = name,res@Hz,posXxposY,scale,transform
+
+monitor = $monitorA,1920x1080@60,0x0,1,transform,1     # rotado 90°
+monitor = $monitorB,1920x1080@60,1080x0,1               # central
+monitor = $monitorC,1920x1200@165,3000x0,1.5            # laptop a la derecha
+
+# ─────────────────────────────
+# Modificadores y combinaciones de teclas
+# ─────────────────────────────
+$mainMod = SUPER
+$altControl = Alt_CTRL
+$modA = SUPER_CTRL
+$modB = SUPER_SHIFT
+$modC = SUPER
+
+# ─────────────────────────────
+# Colores y estética
+# ─────────────────────────────
+$activeBorder = 33ccffFF
+$border = 595959FF
+
+# ─────────────────────────────
+# Fondo de pantalla
+# ─────────────────────────────
+$wallpaper = street.jpg
+

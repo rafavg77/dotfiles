@@ -1,0 +1,50 @@
+configuration {
+    modi: "drun,run";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    drun-display-format: "{icon} {name}";
+    font: "JetBrainsMono Nerd Font 12";
+    display-drun: "Launch  ";
+}
+
+@theme "solarized-dark"
+
+window {
+    width: 50%;
+    border: 2px;
+    border-radius: 12px;
+    location: center;
+    anchor: center;
+    transparency: "real";
+    background-color: #1e1e2e;
+}
+
+mainbox {
+    border: 0px;
+    children: [inputbar, listview];
+}
+
+inputbar {
+    padding: 12px;
+    background-color: #252536;
+    text-color: #eeeeee;
+}
+
+listview {
+    columns: 2;
+    lines: 8;
+    spacing: 6px;
+    scrollbar: false;
+    background-color: #1e1e2e;
+}
+
+element {
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+
+element selected {
+    background-color: #33ccff;
+    text-color: #000000;
+}
+
